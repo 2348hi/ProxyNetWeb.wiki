@@ -1,3 +1,3 @@
 Welcome to the ProxyNetWeb wiki!
 
-Check Out Our Readme.md For More Info
+Check out our README.MD for more info.
